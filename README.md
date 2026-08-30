@@ -4,7 +4,7 @@ Dies ist ein kleines Übungsrepo, um den Ablauf eines Pull Requests auf GitHub z
 
 ## Was ist hier passiert?
 
-Dieses Repository wurde angelegt, um das erstellen eines Pull Requests zu üben:
+Dieses Repository wurde angelegt, um das Erstellen eines Pull Requests zu üben:
 
 1. Ein Branch wird erstellt
 2. Eine kleine Änderung wird gemacht
